@@ -194,9 +194,7 @@ Console.WriteLine(LocalizationManager.Current.Home.Welcome.Title);
 For MAUI projects, add this to your `.csproj` to prevent bundle errors:
 
 ```xml
-<PropertyGroup>
-    <EnableDefaultContentItems>false</EnableDefaultContentItems>
-</PropertyGroup>
+
 
 <ItemGroup>
     <Content Remove="i18n\**\*.json" />
@@ -310,7 +308,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License .
 
 ## Support
 
