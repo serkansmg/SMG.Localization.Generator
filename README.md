@@ -2,8 +2,8 @@
 
 A powerful source generator for strongly-typed localization in .NET applications with support for nested JSON structures, dependency injection, and real-time language switching.
 
-[![NuGet](https://img.shields.io/nuget/v/SMG.Localization.Generator)](https://www.nuget.org/packages/SMG.Localization.Generator)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![NuGet](https://img.shields.io/nuget/v/SMGLocalization.SourceGenerator?style=flat-square)](https://www.nuget.org/packages/SMGLocalization.SourceGenerator/)
+[![NuGet Downloads](https://img.shields.io/nuget/dt/SMGLocalization.SourceGenerator?style=flat-square)](https://www.nuget.org/packages/SMGLocalization.SourceGenerator/)
 
 ## Features
 
