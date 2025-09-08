@@ -1,0 +1,5 @@
+<Project>
+    <ItemGroup>
+        <AdditionalFiles Include="i18n\**\*.json" Condition="Exists('$(MSBuildProjectDirectory)\i18n')" />
+    </ItemGroup>
+</Project>

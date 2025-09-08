@@ -1,0 +1,13 @@
+{
+  "HeaderTitle": "Ana Sayfa",
+    "About": "Bu uygulama hakkında",
+  "Welcome": {
+    "Title": "Hoş Geldiniz",
+    "Subtitle": "Akıllı Aydınlatma Uygulamasına Hoş Geldiniz!"
+  },
+    "Sidebar": {
+        "Home": "Ana Sayfa",
+        "Weather": "Hava Durumu",
+        "Counter": "Sayaç"
+    }
+}

@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SMG.Localization.Generator", "SMG.Localization.Generator\SMG.Localization.Generator.csproj", "{557BDF27-5BC8-4D01-9675-6260632E5E6B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo.Consumer", "Demo.Consumer\Demo.Consumer.csproj", "{3DFB89FA-A7E9-4512-AB6E-0D0169F0E1EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MauiTestApp", "MauiTestApp\MauiTestApp.csproj", "{FBE3BCE0-112F-4390-B7D7-105030275D84}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{557BDF27-5BC8-4D01-9675-6260632E5E6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{557BDF27-5BC8-4D01-9675-6260632E5E6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{557BDF27-5BC8-4D01-9675-6260632E5E6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{557BDF27-5BC8-4D01-9675-6260632E5E6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3DFB89FA-A7E9-4512-AB6E-0D0169F0E1EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3DFB89FA-A7E9-4512-AB6E-0D0169F0E1EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3DFB89FA-A7E9-4512-AB6E-0D0169F0E1EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3DFB89FA-A7E9-4512-AB6E-0D0169F0E1EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FBE3BCE0-112F-4390-B7D7-105030275D84}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBE3BCE0-112F-4390-B7D7-105030275D84}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBE3BCE0-112F-4390-B7D7-105030275D84}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBE3BCE0-112F-4390-B7D7-105030275D84}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

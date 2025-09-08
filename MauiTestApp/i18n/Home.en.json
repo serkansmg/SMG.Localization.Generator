@@ -1,0 +1,13 @@
+{
+  "HeaderTitle": "Dashboard",
+  "About": "About this app",
+  "Welcome": {
+    "Title": "Welcome!",
+    "Subtitle": "Control your lights easily."
+  },
+  "Sidebar": {
+    "Home": "Home",
+    "Weather": "Weather",
+    "Counter": "Counter"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "App": {
+    "Name": "Smart Lighting",
+    "Version": "1.0"
+  },
+  "Buttons": {
+    "Save": "Save", 
+    "Cancel": "Cancel"
+  }
+}

@@ -1,0 +1,34 @@
+﻿@page "/"
+@inject ILocalizationService Localization
+@using SMG.Localization.Generated
+@implements IDisposable
+
+<h3>@Localization.Current.Common.App.Name</h3>
+<p>@Localization.Current.Home.Welcome.Title</p>
+
+<button @onclick="@(() => ChangeLanguage("en"))">English</button>
+<button @onclick="@(() => ChangeLanguage("tr"))">Türkçe</button>
+
+@code {
+    protected override void OnInitialized()
+    {
+        Localization.LanguageChanged += OnLanguageChanged;
+    }
+
+    private void ChangeLanguage(string language)
+    {
+        Localization.SetLanguage(language);
+
+    }
+
+    private void OnLanguageChanged(object sender, LanguageChangedEventArgs e)
+    {
+        Console.WriteLine($"Language changed from {e.OldLanguage} to {e.NewLanguage}");
+        InvokeAsync(StateHasChanged); // UI'ı güncelle
+    }
+
+    public void Dispose()
+    {
+        Localization.LanguageChanged -= OnLanguageChanged;
+    }
+}

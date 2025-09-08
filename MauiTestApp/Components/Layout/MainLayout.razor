@@ -1,0 +1,37 @@
+﻿@inherits LayoutComponentBase
+@inject ILocalizationService Localization
+@using SMG.Localization.Generated
+@implements IDisposable
+<div class="page">
+    <div class="sidebar">
+        <NavMenu/>
+    </div>
+
+    <main>
+        <div class="top-row px-4">
+            <a href="https://learn.microsoft.com/aspnet/core/" target="_blank">@Localization.Current.Home.About</a>
+        </div>
+
+        <article class="content px-4">
+            @Body
+        </article>
+        
+    </main>
+</div>
+@code {
+    protected override void OnInitialized()
+    {
+        Localization.LanguageChanged += OnLanguageChanged;
+    }
+
+    private void OnLanguageChanged(object sender, LanguageChangedEventArgs e)
+    {
+        Console.WriteLine($"Language changed from {e.OldLanguage} to {e.NewLanguage}");
+        InvokeAsync(StateHasChanged); // UI'ı güncelle
+    }
+
+    public void Dispose()
+    {
+        Localization.LanguageChanged -= OnLanguageChanged;
+    }
+}

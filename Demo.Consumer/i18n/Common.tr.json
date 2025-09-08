@@ -1,0 +1,10 @@
+{
+  "App": {
+    "Name": "Akıllı Aydınlatma",
+    "Version": "1.0"
+  },
+  "Buttons": {
+    "Save": "Kaydet", 
+    "Cancel": "İptal"
+  }
+}
