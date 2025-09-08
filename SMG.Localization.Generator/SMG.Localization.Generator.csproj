@@ -2,24 +2,24 @@
 
     <PropertyGroup>
         <TargetFramework>netstandard2.0</TargetFramework>
-        <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
-        <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
         <LangVersion>preview</LangVersion>
 
-        <!-- NuGet Package Properties -->
-        <PackageId>SMG.Localization.Generator</PackageId>
-        <PackageVersion>1.0.0</PackageVersion>
+        <!-- Package metadata -->
+        <PackageId>SMGLocalization.SourceGenerator</PackageId>
+        <Version>1.0.0</Version>
         <Authors>Serkan Polat</Authors>
-        <Company>SMG Multimedia</Company>
-        <Description>Source generator for strongly-typed localization with nested JSON support and dependency injection</Description>
-        <PackageTags>localization;i18n;source-generator;blazor;maui;console</PackageTags>
+        <Company>SMG Multimedya ve Proje Hizmetleri A.Ş.</Company>
+        <Description>Source generator for strongly-typed localization with nested JSON support and dependency injection for .NET applications</Description>
+        <PackageTags>localization;i18n;source-generator;blazor;maui;console;dotnet</PackageTags>
         <PackageProjectUrl>https://github.com/serkansmg/SMG.Localization.Generator</PackageProjectUrl>
         <RepositoryUrl>https://github.com/serkansmg/SMG.Localization.Generator</RepositoryUrl>
-        <PackageLicense>MIT</PackageLicense>
-        <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
-        <PackageReleaseNotes>Initial release with DI support and language change events</PackageReleaseNotes>
+        <RepositoryType>git</RepositoryType>
+
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageReadmeFile>README.nuget.md</PackageReadmeFile>
 
         <!-- Source Generator specific -->
+        <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
         <IncludeBuildOutput>false</IncludeBuildOutput>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <DevelopmentDependency>true</DevelopmentDependency>
@@ -29,18 +29,20 @@
     <ItemGroup>
         <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.8.0" PrivateAssets="all" />
         <PackageReference Include="Microsoft.CodeAnalysis.Analyzers" Version="3.3.4" PrivateAssets="all" />
-        <PackageReference Include="System.Text.Json" Version="8.0.0" PrivateAssets="all" />
+        <PackageReference Include="System.Text.Json" Version="9.0.8" PrivateAssets="all" />
     </ItemGroup>
 
-    <!-- Analyzer packaging - Bu kısım çok önemli -->
+    <!-- Analyzer packaging -->
     <ItemGroup>
         <None Include="$(OutputPath)$(AssemblyName).dll" Pack="true" PackagePath="analyzers\dotnet\cs\$(AssemblyName).dll" Visible="false" />
     </ItemGroup>
 
-    <!-- Build props file for automatic AdditionalFiles setup -->
+    <!-- Build props/targets ve README -->
     <ItemGroup>
-        <None Include="build\SMG.Localization.Generator.props" Pack="true" PackagePath="build\SMG.Localization.Generator.props" />
-        <None Include="build\SMG.Localization.Generator.targets" Pack="true" PackagePath="build\SMG.Localization.Generator.targets" />
+        <None Include="build\SMGLocalization.SourceGenerator.props" Pack="true" PackagePath="build\SMGLocalization.SourceGenerator.props" />
+        <None Include="build\SMGLocalization.SourceGenerator.targets" Pack="true" PackagePath="build\SMGLocalization.SourceGenerator.targets" />
+        <None Include="README.nuget.md" Pack="true" PackagePath="/" />
+        <None Include="README.md" Pack="true" PackagePath="/" />
     </ItemGroup>
 
 </Project>

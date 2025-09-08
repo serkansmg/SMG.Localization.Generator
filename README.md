@@ -21,7 +21,7 @@ A powerful source generator for strongly-typed localization in .NET applications
 ### From NuGet
 
 ```xml
-<PackageReference Include="SMG.Localization.Generator" Version="1.0.0">
+<PackageReference Include="SMGLocalization.SourceGenerator" Version="1.0.0">
     <PrivateAssets>all</PrivateAssets>
     <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
 </PackageReference>
