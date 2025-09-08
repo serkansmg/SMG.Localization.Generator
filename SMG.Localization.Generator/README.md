@@ -197,6 +197,7 @@ For MAUI projects, add this to your `.csproj` to prevent bundle errors:
 
 <ItemGroup>
     <Content Remove="i18n\**\*.json" />
+    <AdditionalFiles Include="i18n\**\*.json" />
 </ItemGroup>
 ```
 

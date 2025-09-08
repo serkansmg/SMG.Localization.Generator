@@ -71,7 +71,7 @@ Create an `i18n` folder in your project root and add JSON files using the patter
 ```json
 {
   "App": {
-    "Name": "Akıllı Aydınlatma", 
+    "Name": "Akıllı Aydınlatma",
     "Version": "1.0"
   },
   "Buttons": {
@@ -195,9 +195,9 @@ For MAUI projects, add this to your `.csproj` to prevent bundle errors:
 
 ```xml
 
-
 <ItemGroup>
     <Content Remove="i18n\**\*.json" />
+    <AdditionalFiles Include="i18n\**\*.json" />
 </ItemGroup>
 ```
 
@@ -308,7 +308,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the MIT License .
+This project is licensed under the MIT License.
 
 ## Support
 

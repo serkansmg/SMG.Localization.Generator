@@ -107,8 +107,9 @@ public void Dispose()
 For MAUI projects, add this to prevent bundle errors:
 
 ```xml
-<ItemGroup>
+ <ItemGroup>
     <Content Remove="i18n\**\*.json" />
+    <AdditionalFiles Include="i18n\**\*.json" />
 </ItemGroup>
 ```
 
