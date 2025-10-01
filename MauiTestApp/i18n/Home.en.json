@@ -3,7 +3,8 @@
   "About": "About this app",
   "Welcome": {
     "Title": "Welcome!",
-    "Subtitle": "Control your lights easily."
+    "Subtitle": "Control your lights easily.",
+    "Description":"this is a simple app to demonstrate localization in .NET MAUI."
   },
   "Sidebar": {
     "Home": "Home",

@@ -197,7 +197,7 @@ For MAUI projects, add this to your `.csproj` to prevent bundle errors:
 
 <ItemGroup>
     <Content Remove="i18n\**\*.json" />
-    <AdditionalFiles Include="i18n\**\*.json" />
+    <AdditionalFiles Include="i18n\**\*.json" CopyToOutputDirectory="Always"/>
 </ItemGroup>
 ```
 
@@ -295,6 +295,8 @@ dotnet run
 cd ../MauiTestApp
 dotnet build
 ```
+## Change Log
+- force roslyn to re-generate code on every build to pick up new/removed json files
 
 ## Requirements
 

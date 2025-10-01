@@ -3,7 +3,8 @@
     "About": "Bu uygulama hakkında",
   "Welcome": {
     "Title": "Hoş Geldiniz",
-    "Subtitle": "Akıllı Aydınlatma Uygulamasına Hoş Geldiniz!"
+    "Subtitle": "Akıllı Aydınlatma Uygulamasına Hoş Geldiniz!",
+    "Description": "Bu, .NET MAUI'de yerelleştirmeyi göstermek için basit bir uygulamadır."
   },
     "Sidebar": {
         "Home": "Ana Sayfa",
